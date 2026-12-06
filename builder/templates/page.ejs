@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= title %> | TurboWarp Documentation</title>
+    <% if (description) { %>
+      <meta name="description" content="<%= description %>">
+      <meta property="og:description" content="<%= description %>">
+    <% } %>
+    <meta property="og:title" content="<%= title %> | TurboWarp Documentation">
+    <meta property="og:url" content="<%= siteURL %><%= route %>">
+    <link rel="canonical" href="<%= siteURL %><%= route %>">
+    <% if (noindex) { %>
+      <meta name="robots" content="noindex">
+    <% } %>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/assets/code-theme.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/search.js" defer></script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a class="navbar-brand" href="/">
+          <img src="/assets/turbowarp.svg" alt="" width="32" height="32">
+          <span>TurboWarp Documentation</span>
+        </a>
+        <form class="search-form navbar-search" action="/search" role="search">
+          <input type="search" name="q" placeholder="Search" aria-label="Search documentation" autocomplete="off">
+        </form>
+      </div>
+    </header>
+
+    <%- bodyHTML %>
+
+    <% if (usesScratchblocks) { %>
+      <script src="/assets/scratchblocks.js"></script>
+      <script>scratchblocks.renderMatching("pre.blocks", { style: "scratch3" });</script>
+    <% } %>
+  </body>
+</html>

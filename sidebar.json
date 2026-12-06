@@ -1,0 +1,93 @@
+[
+  {
+    "label": "General",
+    "items": [
+      "cloud-variables",
+      "embedding",
+      "unshared-projects",
+      "scratch-accounts",
+      "farbling",
+      "url-parameters"
+    ]
+  },
+  {
+    "label": "Advanced Settings",
+    "items": [
+      "custom-fps",
+      "interpolation",
+      "high-quality-pen",
+      "remove-fencing",
+      "remove-misc-limits",
+      "infinite-clones",
+      "warp-timer",
+      "custom-stage-size",
+      "disable-compiler"
+    ]
+  },
+  {
+    "label": "Compiler",
+    "items": [
+      "how",
+      "javascript",
+      "new-compiler"
+    ]
+  },
+  {
+    "label": "New blocks",
+    "items": [
+      "return",
+      "blocks",
+      "cors"
+    ]
+  },
+  {
+    "label": "Contribute",
+    "items": [
+      "translate",
+      "donate"
+    ]
+  },
+  {
+    "label": "Packager",
+    "link": "packager/index",
+    "items": [
+      "packager/embedding",
+      "packager/commercial-use",
+      "packager/dynamic-stage-resize",
+      "packager/special-cloud-behaviors",
+      "packager/offline"
+    ]
+  },
+  {
+    "label": "Desktop App",
+    "items": [
+      "desktop/rich-presence"
+    ]
+  },
+  {
+    "label": "Development",
+    "link": "development/index",
+    "items": [
+      {
+        "label": "Custom Extension Tutorial",
+        "items": [
+          "development/extensions/introduction",
+          "development/extensions/hello-world",
+          "development/extensions/inputs",
+          "development/extensions/async",
+          "development/extensions/sandbox",
+          "development/extensions/unsandboxed",
+          "development/extensions/better-development-server",
+          "development/extensions/assorted-apis",
+          "development/extensions/hats",
+          "development/extensions/compatibility",
+          "development/extensions/share",
+          "development/extensions/wrapping-up"
+        ]
+      },
+      "development/getting-started",
+      "development/globals",
+      "development/scratchx"
+    ]
+  }
+]
