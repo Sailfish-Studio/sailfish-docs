@@ -1,1 +1,1 @@
-See https://github.com/TurboWarp/docs#writing-content
+See https://github.com/Sailfish-Studio/sailfish-docs#writing-content

@@ -1,19 +1,19 @@
-# How TurboWarp runs Scratch projects 10-100x faster
+# How Sailfish runs Scratch projects 10-100x faster
 
-TurboWarp uses a *compiler* while Scratch uses an *interpreter*. This allows TurboWarp to run somewhere between 10-100x faster depending on the project, but it makes live script editing [impracticable](#live-script-editing).
+Sailfish uses a *compiler* while Scratch uses an *interpreter*. This allows Sailfish to run somewhere between 10-100x faster depending on the project, but it makes live script editing [impracticable](#live-script-editing).
 
 <table style="text-align: center">
     <thead>
         <tr>
             <th>Test</th>
             <th>Scratch</th>
-            <th>TurboWarp</th>
+            <th>Sailfish</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>
-                <div><a href="https://scratch.mit.edu/projects/310372816/">Quicksort</a></div>
+                <div><a href="https://sailfish.studio/projects/310372816/">Quicksort</a></div>
                 <div>Sort 200000 random items</div>
                 <div>Lower is better</div>
             </td>
@@ -22,7 +22,7 @@ TurboWarp uses a *compiler* while Scratch uses an *interpreter*. This allows Tur
         </tr>
         <tr>
             <td>
-                <div><a href="https://scratch.mit.edu/projects/412737809/">Cycles Raytracer</a></div>
+                <div><a href="https://sailfish.studio/projects/412737809/">Cycles Raytracer</a></div>
                 <div>res=1 samp=10 dof=.08</div>
                 <div>Lower is better</div>
             </td>
@@ -31,7 +31,7 @@ TurboWarp uses a *compiler* while Scratch uses an *interpreter*. This allows Tur
         </tr>
         <tr>
             <td>
-                <div><a href="https://scratch.mit.edu/projects/611788242/">Faster SHA-256 Hash</a></div>
+                <div><a href="https://sailfish.studio/projects/611788242/">Faster SHA-256 Hash</a></div>
                 <div>Hashes per second</div>
                 <div>Higher is better</div>
             </td>
@@ -113,7 +113,7 @@ Whenever Scratch executes any block, it has to do a lot of things:
 
 The interpreter overhead is added on top of the overhead of JavaScript itself. As this code involves many dynamic types, it can be hard for the JavaScript JIT to optimize it.
 
-TurboWarp's compiler removes all of that overhead by converting scripts directly to JavaScript functions. For example, the above script becomes:
+Sailfish's compiler removes all of that overhead by converting scripts directly to JavaScript functions. For example, the above script becomes:
 
 ```js
 const myVariable = stage.variables["`jEk@4|i[#Fk?(8x)AV.-my variable"];
@@ -184,7 +184,7 @@ return function fun1_sort () {
 };
 ```
 
-Functions such as `compareGreaterThan` and `listReplace` are part of the TurboWarp runtime and are implemented to match the strange behaviors of Scratch. The functions used by bubble sort are shown below, for your reference. Accuracy and performance are a higher priority than readability for these functions as they tend to be quite hot.
+Functions such as `compareGreaterThan` and `listReplace` are part of the Sailfish runtime and are implemented to match the strange behaviors of Scratch. The functions used by bubble sort are shown below, for your reference. Accuracy and performance are a higher priority than readability for these functions as they tend to be quite hot.
 
 ```js
 const isNotActuallyZero = val => {

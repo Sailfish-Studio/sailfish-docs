@@ -1,14 +1,14 @@
-# TurboWarp Blocks
+# Sailfish Blocks
 
-The called "TurboWarp Blocks" has a few new blocks in it. The name and composition of this extension predates the custom extension system by a couple years, which is why it's a bit unusual.
+The called "Sailfish Blocks" has a few new blocks in it. The name and composition of this extension predates the custom extension system by a couple years, which is why it's a bit unusual.
 
-## is compiled? and is TurboWarp? {#is-compiled}
+## is compiled? and is Sailfish? {#is-compiled}
 
 ```scratch
 <is compiled? :: custom-arg>
 ```
 
-See https://scratch.mit.edu/projects/414716080/
+See https://sailfish.studio/projects/414716080/
 
 This is the only block in this list that is "compatible" with Scratch since it's actually just an argument reporter.
 

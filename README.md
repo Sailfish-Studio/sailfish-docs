@@ -1,25 +1,42 @@
-# TurboWarp Docs
+# Sailfish Docs
 
-https://docs.turbowarp.org/
+https://docs.sailfish.studio/
 
-This repository contains documentation for TurboWarp.
+This repository contains the documentation for [Sailfish Studio](https://github.com/Sailfish-Studio).
 
 ## Writing content
 
-If you found a typo or have a suggestion to improve the pages, the easiest way to get it resolved is to post about it on the Scratch profile https://scratch.mit.edu/users/GarboMuffin/#comments or in GitHub issues https://github.com/TurboWarp/docs/issues/new. Alternatively, you can submit a pull request yourself containing a fix.
+If you found a typo or have a suggestion to improve the pages, the easiest way to get it resolved is to
+open a [GitHub issue](https://github.com/Sailfish-Studio/sailfish-docs/issues/new). Alternatively, you can
+submit a pull request yourself containing a fix.
 
 If you'd like to write a new page, we'd prefer that you ask us first before you spend much time writing.
 
-## Local Development
+## Local development
 
-Documentation is inside the `docs` folder, generally that is all you will have to touch.
+Documentation lives inside the `docs` folder, generally that is all you will have to touch when changing content.
 
-To convert the markdown into a website, we have a custom static site generator also maintained in this repo in the `builder` folder.
+To convert the markdown into a website we use a custom static site generator maintained in this repo in the
+`builder` folder. It is written in TypeScript and runs directly on [Bun](https://bun.sh/) (no build step).
 
 ```bash
-npm ci
-# For development -> open http://localhost:3000/
-npm start
-# For production -> see build folder
-npm run build
+bun install
+bun run start   # or: bun --watch builder/server.ts -> http://localhost:3000/
+bun run build   # writes the static site to ./build
+```
+
+`PORT` changes the development server port (default `3000`).
+
+## Project layout
+
+- `docs/` — markdown sources, one page per file
+- `builder/` — TypeScript static site generator (express dev server, markdown-it renderer, EJS templates)
+- `static/` — static assets copied verbatim into the build
+- `sidebar.json`, `redirects.json` — navigation and redirect configuration
+
+## Development checks
+
+```bash
+bun run typecheck   # tsc --noEmit (strict)
+bun run test        # vitest + supertest smoke tests
 ```

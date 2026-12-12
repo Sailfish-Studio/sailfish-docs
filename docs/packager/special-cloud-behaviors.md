@@ -1,7 +1,7 @@
 # Special cloud behaviors
 
 :::info
-This page is about the [TurboWarp Packager](https://turbowarp.org/).
+This page is about the [Sailfish Packager](https://sailfish.studio/).
 :::
 
 The disabled-by-default "Special cloud behaviors" option changes the behavior of specifically named cloud variables to unlock new compatibilities for your project. This is based on a [similar feature in HTMLifier](https://github.com/SheepTester/htmlifier/wiki/Special-cloud-behaviours). This feature can be enabled in the "Cloud variables" section.
@@ -62,4 +62,4 @@ If the JavaScript returns a [Promise](https://developer.mozilla.org/en-US/docs/W
 
 ## Further information and discussion {#further-information}
 
-See https://github.com/TurboWarp/packager/issues/48
+See https://github.com/Sailfish-Studio/sailfish-packager/issues/48

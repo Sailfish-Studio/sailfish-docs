@@ -1,6 +1,6 @@
 # New Compiler
 
-The compiler is the part of TurboWarp that converts projects to JavaScript. On September 20, 2025, we released a new compiler that is better at analyzing the scripts inside projects to generate even faster JavaScript.
+The compiler is the part of Sailfish that converts projects to JavaScript. On September 20, 2025, we released a new compiler that is better at analyzing the scripts inside projects to generate even faster JavaScript.
 
 :::warning
 The new compiler breaks a small handful of custom extensions. See the [extensions](#extensions) section below for details and workarounds.
@@ -23,7 +23,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
     <tbody>
         <tr>
             <td>
-                <div><a href="https://turbowarp.org/1201938491">Linux in Scratch</a></div>
+                <div><a href="https://sailfish.studio/1201938491">Linux in Scratch</a></div>
                 <div>Time until shell</div>
                 <div>Lower is better</div>
             </td>
@@ -32,7 +32,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
         </tr>
         <tr>
             <td>
-                <div><a href="https://turbowarp.org/611788242">Faster SHA-256 Hash</a></div>
+                <div><a href="https://sailfish.studio/611788242">Faster SHA-256 Hash</a></div>
                 <div>Hashes per second</div>
                 <div>Higher is better</div>
             </td>
@@ -41,7 +41,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
         </tr>
         <tr>
             <td>
-                <div><a href="https://turbowarp.org/310372816">Quicksort</a></div>
+                <div><a href="https://sailfish.studio/310372816">Quicksort</a></div>
                 <div>Sort 200000 random items</div>
                 <div>Lower is better</div>
             </td>
@@ -57,17 +57,17 @@ The performance gain varies a lot depending on the project. Some projects run tw
 
 ### Warp timer {#warp-timer}
 
-The [warp timer](warp-timer) forces blocks marked as "run without screen refresh" to briefly pause after running for 500 ms to prevent an infinite loop from causing you to lose unsaved work. This is why the warp timer is automatically enabled when you open the TurboWarp editor.
+The [warp timer](warp-timer) forces blocks marked as "run without screen refresh" to briefly pause after running for 500 ms to prevent an infinite loop from causing you to lose unsaved work. This is why the warp timer is automatically enabled when you open the Sailfish editor.
 
 Unfortunately, the warp timer breaks many of the assumptions that the new compiler uses to optimize projects, so do not expect major performance improvements while you are in the editor or otherwise have the warp timer enabled. They won't run slower than they did in the old compiler, though.
 
 ### Extension compatibility {#extensions}
 
-All extensions included in the TurboWarp extension list will work the same, and a vast majority of custom extensions will also continue to work the same.
+All extensions included in the Sailfish extension list will work the same, and a vast majority of custom extensions will also continue to work the same.
 
-A small handful of custom extensions use an API called `i_will_not_ask_for_help_when_these_break` to integrate more directly with the compiler. We gave this API that crazy name because we knew it was going to break at some point, and we didn't want a small handful of extensions to restrict us from being able to change the compiler's internals when needed. If your project requires these extensions, you can use https://experiments.turbowarp.org/old-compiler/ instead until extensions become compatible.
+A small handful of custom extensions use an API called `i_will_not_ask_for_help_when_these_break` to integrate more directly with the compiler. We gave this API that crazy name because we knew it was going to break at some point, and we didn't want a small handful of extensions to restrict us from being able to change the compiler's internals when needed. If your project requires these extensions, you can use https://experiments.sailfish.studio/old-compiler/ instead until extensions become compatible.
 
-If you also need to package your project, you can use https://packager-legacy.turbowarp.org/old-compiler/.
+If you also need to package your project, you can use https://packager-legacy.sailfish.studio/old-compiler/.
 
 ## Brief technical overview {#technical-overview}
 
@@ -117,14 +117,14 @@ If warp timer is enabled or the script is not marked as "run without screen refr
 
 ## Credits {#credits}
 
-[Tacodiva](https://scratch.mit.edu/users/Tacodiva7729/) did almost all the work and persevered through an impossibly long review process.
+[Tacodiva](https://sailfish.studio/users/Tacodiva7729/) did almost all the work and persevered through an impossibly long review process.
 
 Early testers helped us find and fix many bugs before release:
 
- * [Krypto](https://scratch.mit.edu/users/KryptoScratcher/)
- * [Vadik1](https://scratch.mit.edu/users/Vadik1/)
- * [SpinningCube](https://scratch.mit.edu/users/SpinningCube/)
- * [GamingWithDominic](https://scratch.mit.edu/users/GamingWithDominic/)
- * [Scratch_Fakemon](https://scratch.mit.edu/users/Scratch_Fakemon/)
- * [LSPECTRONIZTAR](https://scratch.mit.edu/users/LSPECTRONIZTAR/)
- * [Terminal](https://scratch.mit.edu/users/windowscj/)
+ * [Krypto](https://sailfish.studio/users/KryptoScratcher/)
+ * [Vadik1](https://sailfish.studio/users/Vadik1/)
+ * [SpinningCube](https://sailfish.studio/users/SpinningCube/)
+ * [GamingWithDominic](https://sailfish.studio/users/GamingWithDominic/)
+ * [Scratch_Fakemon](https://sailfish.studio/users/Scratch_Fakemon/)
+ * [LSPECTRONIZTAR](https://sailfish.studio/users/LSPECTRONIZTAR/)
+ * [Terminal](https://sailfish.studio/users/windowscj/)

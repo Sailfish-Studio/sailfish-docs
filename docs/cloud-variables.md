@@ -1,6 +1,6 @@
 # Cloud Variables
 
-TurboWarp has its own cloud variable server independent of Scratch.
+Sailfish has its own cloud variable server independent of Scratch.
 
 Some things to keep in mind:
 
@@ -19,13 +19,13 @@ We allow and encourage developing bots and custom clients. Remember that **this 
 
 ### Protocol {#protocol}
 
-The protocol is the [same as Scratch's cloud variables](https://github.com/TurboWarp/cloud-server/blob/master/doc/protocol.md). We provide a [barebones reference library for Node.js](https://github.com/TurboWarp/mist). As the protocol is fully open, you can use any library you want. There are many to choose from.
+The protocol is the [same as Scratch's cloud variables](https://github.com/Sailfish-Studio/cloud-server/blob/master/doc/protocol.md). We provide a [barebones reference library for Node.js](https://github.com/Sailfish-Studio/mist). As the protocol is fully open, you can use any library you want. There are many to choose from.
 
 ### User-Agent is required {#user-agent}
 
 Bots must provide a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent) header. It must include contact information (such as a Scratch username, email address, GitHub issues, etc.) and the name and version of the cloud variable library being used (if applicable). Exact syntax does not matter; just needs to be human readable. Some examples of good User-Agents:
 
- - `multiplayer leaderboard bot by https://scratch.mit.edu/users/TestMuffin`
+ - `multiplayer leaderboard bot by https://sailfish.studio/users/TestMuffin`
  - `cloud-variable-library/1.0.1 contact@example.com`
 
 Exception: If your bot is running in a web browser where you can't control the User-Agent. In this case, your browser automatically includes enough alternative headers that we can check what your use case is.
@@ -60,7 +60,7 @@ If someone does not specify `contactInformation`, you should not let them contin
 To actually set the User-Agent, look at the documentation for the WebSocket library you use. They probably won't mention User-Agent specifically, but they should mention how to set headers in general. For example, using the Node.js [ws](https://www.npmjs.com/package/ws) client, you would do:
 
 ```js
-const ws = new WebSocket("wss://clouddata.turbowarp.org", {
+const ws = new WebSocket("wss://clouddata.sailfish.studio", {
   headers: {
     "user-agent": userAgentGoesHere
   }
@@ -125,5 +125,5 @@ The server will periodically send [WebSocket pings](https://developer.mozilla.or
 
 To make things easier for us, you, and anyone using your library, please log these things somewhere (such as in error messages) instead of silently ignoring them:
 
- - WebSocket close codes. All of the 4XXX codes are [listed in this table](https://github.com/TurboWarp/cloud-server/blob/master/doc/protocol.md#server---client). The error messages `connection closed` and `connection closed with code 4002` both accurately describe a situation where the connection was blocked due to an invalid username, but only the latter makes this clear.
+ - WebSocket close codes. All of the 4XXX codes are [listed in this table](https://github.com/Sailfish-Studio/cloud-server/blob/master/doc/protocol.md#server---client). The error messages `connection closed` and `connection closed with code 4002` both accurately describe a situation where the connection was blocked due to an invalid username, but only the latter makes this clear.
  - Invalid JSON received from the server. If the server has something it needs you to know that it cannot convey via exit code alone, we sometimes send you just a plain text (non-JSON-encoded) message.

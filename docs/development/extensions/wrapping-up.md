@@ -2,9 +2,9 @@
 
 We hope that you found this tutorial helpful. Please give feedback and ask questions:
 
- - Feedback about the tutorial: https://scratch.mit.edu/users/GarboMuffin/#comments
- - Bug tracker and suggestion tracker: https://github.com/TurboWarp/extensions/issues
- - General discussion: https://github.com/TurboWarp/extensions/discussions
+ - Feedback about the tutorial: https://github.com/Sailfish-Studio/sailfish-docs/issues/new
+ - Bug tracker and suggestion tracker: https://github.com/Sailfish-Studio/sailfish-extensions/issues
+ - General discussion: https://github.com/Sailfish-Studio/sailfish-extensions/discussions
 
 Thank you for reading this far.
 
