@@ -96,8 +96,8 @@ export const build = (mode) => {
 
   addFile(
     "/assets/scratchblocks.js",
-    fs.readFileSync(fileURLToPath(import.meta.resolve("@turbowarp/scratchblocks"))),
-    "@turbowarp/scratchblocks"
+    fs.readFileSync(fileURLToPath(import.meta.resolve("@sailfish/scratchblocks"))),
+    "@sailfish/scratchblocks"
   );
 
   const pages = listFiles(docsRoot)

@@ -12,7 +12,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@turbowarp/scratchblocks": "^3.6.7",
+    "@sailfish/scratchblocks": "^3.6.7",
     "ejs": "^3.1.10",
     "github-slugger": "^2.0.0",
     "markdown-it": "^15.0.3",
