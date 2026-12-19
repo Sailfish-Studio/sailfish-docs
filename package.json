@@ -22,7 +22,8 @@
     "build": "bun builder/build-production.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "deploy:pages": "bun run build && bunx wrangler@4 pages deploy build --project-name sailfish-docs --branch main"
   },
   "engines": {
     "bun": ">=1.4.5"

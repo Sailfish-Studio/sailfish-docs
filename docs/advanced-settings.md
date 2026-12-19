@@ -8,7 +8,7 @@ Advanced settings allow you to reconfigure your project to do things that Scratc
 
 Navigate using the sidebar on the left. Look under the "Advanced settings" category.
 
-<!-- Migration for old links to https://docs.sailfish.studio/advanced-settings#high-quality-pen -->
+<!-- Migration for old links to https://sailfish-docs.pages.dev/advanced-settings#high-quality-pen -->
 <script>
 if (location.hash === "#high-quality-pen") {
   location.replace("/high-quality-pen");

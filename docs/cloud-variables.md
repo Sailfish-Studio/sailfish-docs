@@ -25,7 +25,7 @@ The protocol is the [same as Scratch's cloud variables](https://github.com/Sailf
 
 Bots must provide a valid [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent) header. It must include contact information (such as a Scratch username, email address, GitHub issues, etc.) and the name and version of the cloud variable library being used (if applicable). Exact syntax does not matter; just needs to be human readable. Some examples of good User-Agents:
 
- - `multiplayer leaderboard bot by https://sailfish.studio/users/TestMuffin`
+ - `multiplayer leaderboard bot by https://scratch.mit.edu/users/TestMuffin`
  - `cloud-variable-library/1.0.1 contact@example.com`
 
 Exception: If your bot is running in a web browser where you can't control the User-Agent. In this case, your browser automatically includes enough alternative headers that we can check what your use case is.
@@ -60,7 +60,7 @@ If someone does not specify `contactInformation`, you should not let them contin
 To actually set the User-Agent, look at the documentation for the WebSocket library you use. They probably won't mention User-Agent specifically, but they should mention how to set headers in general. For example, using the Node.js [ws](https://www.npmjs.com/package/ws) client, you would do:
 
 ```js
-const ws = new WebSocket("wss://clouddata.sailfish.studio", {
+const ws = new WebSocket("wss://sailfish-cloud.pages.dev", {
   headers: {
     "user-agent": userAgentGoesHere
   }

@@ -3,11 +3,11 @@ const env = process.env;
 
 const pick = (key: string, fallback: string): string => env[key] || fallback;
 
-export const SAILFISH_WEBSITE = pick('SAILFISH_WEBSITE', 'https://sailfish.studio');
-export const DOCS_ORIGIN = pick('SAILFISH_DOCS_ORIGIN', 'https://docs.sailfish.studio');
-export const EXTENSIONS_ORIGIN = pick('SAILFISH_EXTENSIONS_ORIGIN', 'https://extensions.sailfish.studio');
+export const SAILFISH_WEBSITE = pick('SAILFISH_WEBSITE', 'https://sailfish-studio.pages.dev');
+export const DOCS_ORIGIN = pick('SAILFISH_DOCS_ORIGIN', 'https://sailfish-docs.pages.dev');
+export const EXTENSIONS_ORIGIN = pick('SAILFISH_EXTENSIONS_ORIGIN', 'https://sailfish-extensions.pages.dev');
 export const EDITOR_ORIGIN = pick('SAILFISH_EDITOR_ORIGIN', `${SAILFISH_WEBSITE}/editor`);
-export const PACKAGER_ORIGIN = pick('SAILFISH_PACKAGER_ORIGIN', 'https://packager.sailfish.studio');
-export const DESKTOP_ORIGIN = pick('SAILFISH_DESKTOP_ORIGIN', 'https://desktop.sailfish.studio');
+export const PACKAGER_ORIGIN = pick('SAILFISH_PACKAGER_ORIGIN', 'https://sailfish-packager.pages.dev');
+export const DESKTOP_ORIGIN = pick('SAILFISH_DESKTOP_ORIGIN', 'https://github.com/Sailfish-Studio/sailfish-desktop');
 export const ORG_GITHUB_URL = 'https://github.com/Sailfish-Studio';
 export const ISSUES_URL = `${ORG_GITHUB_URL}/sailfish-docs/issues/new`;

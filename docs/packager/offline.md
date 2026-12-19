@@ -4,7 +4,7 @@ sidebar_label: Offline Packager
 
 # Offline Packager
 
-There are ways to use the [Sailfish Packager](https://packager.sailfish.studio/) offline which can be useful in various circumstances (for example, perhaps your school blocks sailfish.studio).
+There are ways to use the [Sailfish Packager](https://sailfish-packager.pages.dev/) offline which can be useful in various circumstances (for example, perhaps your school blocks sailfish.studio).
 
 We aim to update the offline packager about once a month.
 
@@ -12,7 +12,7 @@ Large assets such as Electron, NW.js, or WKWebView executables are *not* include
 
 ## Desktop App {#desktop}
 
-You can download [Sailfish Desktop](https://desktop.sailfish.studio/), which includes an offline version of the packager. You can access it by pressing file > package project. The built-in packager will automatically load the project you have open in the editor.
+You can download [Sailfish Desktop](https://github.com/Sailfish-Studio/sailfish-desktop/), which includes an offline version of the packager. You can access it by pressing file > package project. The built-in packager will automatically load the project you have open in the editor.
 
 ## Standalone HTML {#html}
 
@@ -22,4 +22,4 @@ The HTML file does not include any update checker. You will have to handle check
 
 ## Web App {#pwa}
 
-The https://packager.sailfish.studio/ is a web app that tries to function offline after loading it once. This is still experimental and we do not recommend relying on this.
+The https://sailfish-packager.pages.dev/ is a web app that tries to function offline after loading it once. This is still experimental and we do not recommend relying on this.

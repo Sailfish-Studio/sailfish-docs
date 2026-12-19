@@ -27,7 +27,7 @@ It depends on what the URL is for.
 
 ## Desktop app {#desktop}
 
-In [Sailfish Desktop](https://desktop.sailfish.studio/), there is an option to bypass CORS to allow access to any website. For security reasons it's disabled by default to match normal web browsers. Open up Desktop Settings under the Settings button in the top left (in older versions Desktop Settings is under the ? button in the top right instead):
+In [Sailfish Desktop](https://github.com/Sailfish-Studio/sailfish-desktop/), there is an option to bypass CORS to allow access to any website. For security reasons it's disabled by default to match normal web browsers. Open up Desktop Settings under the Settings button in the top left (in older versions Desktop Settings is under the ? button in the top right instead):
 
 <p><img src="./assets/desktop-settings.png" width="316" height="298"></p>
 

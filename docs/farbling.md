@@ -8,11 +8,11 @@ Farbling prevents this by intentionally adding random noise into the data visibl
 
 Unfortunately, this causes problems for apps like Sailfish and Scratch. For example, if you draw a circle in a costume and then convert it to a bitmap, we ask your browser to draw the circle onto a canvas, then read its pixels. This is the same code path that trackers use, so it's affected by the farbling. That means that the image that gets saved into your project is not a faithful conversion, but has random noise added to it. This noise can cause your costumes to appear corrupted, especially after several iterations of farbling.
 
-Sailfish contains no trackers and does not use fingerprinting. We are a small open source project that makes no money; we have no reason to want to fingerprint you. If you use an adblocker that shows you how many requests it blocked, you will see it block zero requests on Sailfish because, again, we don't track you. See our privacy policy for more information: https://sailfish.studio/privacy.html
+Sailfish contains no trackers and does not use fingerprinting. We are a small open source project that makes no money; we have no reason to want to fingerprint you. If you use an adblocker that shows you how many requests it blocked, you will see it block zero requests on Sailfish because, again, we don't track you. See our privacy policy for more information: https://sailfish-studio.pages.dev/privacy.html
 
 You should disable farbling for Sailfish to prevent issues. You can (and should) leave it on for websites by default - you just need to turn it off for this particular site. The specific steps to do that vary for each browser, but here's the common ones.
 
-If you can't change browser settings, use [Sailfish Desktop](https://desktop.sailfish.studio/) instead.
+If you can't change browser settings, use [Sailfish Desktop](https://github.com/Sailfish-Studio/sailfish-desktop/) instead.
 
 ## Firefox
 

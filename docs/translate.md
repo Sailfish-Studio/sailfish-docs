@@ -8,7 +8,7 @@ We're looking for people to help translate Sailfish into languages other than En
  - For example, you’re fluent if you can use Sailfish in English, or if you understand griffpatch’s videos. If you struggle to understand sentences without a translator, you’re not fluent.
  - You must be a **NATIVE SPEAKER** of the language you want to translate to.
  - You must have an email address, which you should ideally check at least once a week.
- - You must own an account on [sailfish.studio](https://sailfish.studio/).
+ - You must own an account on [sailfish.studio](https://sailfish-studio.pages.dev/).
 
 If you’re not a native speaker but consider yourself fluent enough, you may also request to join. Keep in mind taking some language classes does not make you fluent. If you wouldn’t change your smartphone’s system language to it, you’re not fluent enough!
 
@@ -18,7 +18,7 @@ We only support languages that Scratch itself supports. Support for RTL language
 
 ### 1. Verify your Scratch account
 
-1. Visit [this Scratch studio](https://sailfish.studio/studios/33665222/comments) with your Scratch account.
+1. Visit [this Scratch studio](https://scratch.mit.edu/studios/33665222/comments) with your Scratch account.
 2. Send a studio comment indicating the language you want to translate to (for example, `Greek`).  
     ![](./assets/scratch-req-language.png)
 

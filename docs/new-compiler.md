@@ -23,7 +23,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
     <tbody>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/1201938491">Linux in Scratch</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/1201938491">Linux in Scratch</a></div>
                 <div>Time until shell</div>
                 <div>Lower is better</div>
             </td>
@@ -32,7 +32,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
         </tr>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/611788242">Faster SHA-256 Hash</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/611788242">Faster SHA-256 Hash</a></div>
                 <div>Hashes per second</div>
                 <div>Higher is better</div>
             </td>
@@ -41,7 +41,7 @@ The performance gain varies a lot depending on the project. Some projects run tw
         </tr>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/310372816">Quicksort</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/310372816">Quicksort</a></div>
                 <div>Sort 200000 random items</div>
                 <div>Lower is better</div>
             </td>
@@ -117,14 +117,14 @@ If warp timer is enabled or the script is not marked as "run without screen refr
 
 ## Credits {#credits}
 
-[Tacodiva](https://sailfish.studio/users/Tacodiva7729/) did almost all the work and persevered through an impossibly long review process.
+[Tacodiva](https://scratch.mit.edu/users/Tacodiva7729/) did almost all the work and persevered through an impossibly long review process.
 
 Early testers helped us find and fix many bugs before release:
 
- * [Krypto](https://sailfish.studio/users/KryptoScratcher/)
- * [Vadik1](https://sailfish.studio/users/Vadik1/)
- * [SpinningCube](https://sailfish.studio/users/SpinningCube/)
- * [GamingWithDominic](https://sailfish.studio/users/GamingWithDominic/)
- * [Scratch_Fakemon](https://sailfish.studio/users/Scratch_Fakemon/)
- * [LSPECTRONIZTAR](https://sailfish.studio/users/LSPECTRONIZTAR/)
- * [Terminal](https://sailfish.studio/users/windowscj/)
+ * [Krypto](https://scratch.mit.edu/users/KryptoScratcher/)
+ * [Vadik1](https://scratch.mit.edu/users/Vadik1/)
+ * [SpinningCube](https://scratch.mit.edu/users/SpinningCube/)
+ * [GamingWithDominic](https://scratch.mit.edu/users/GamingWithDominic/)
+ * [Scratch_Fakemon](https://scratch.mit.edu/users/Scratch_Fakemon/)
+ * [LSPECTRONIZTAR](https://scratch.mit.edu/users/LSPECTRONIZTAR/)
+ * [Terminal](https://scratch.mit.edu/users/windowscj/)

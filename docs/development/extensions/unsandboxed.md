@@ -6,7 +6,7 @@ Unsandboxed extensions run as plain `<script>` tags in the main window rather th
 
 To protect users from malicious extensions, extensions loaded from URLs will only run unsandboxed if their URL begins with one of these *exactly*:
 
- - `https://extensions.sailfish.studio/`
+ - `https://sailfish-extensions.pages.dev/`
  - `http://localhost:8000/`
 
 As you don't have control over extensions.sailfish.studio, you will have to use the latter option. For this, configure your local HTTP server to run on port 8000 instead of what you've been using so far.
@@ -142,7 +142,7 @@ const vm = Scratch.vm;
 
 Dig around for a while to find what you're looking for. Your developer tools will be immensely useful as you can access `Scratch` from there after an extension is loaded, or use the other [debugging global variables](../globals) that are available (but please don't use those in extensions). You may find the [scratch-vm source code](https://github.com/Sailfish-Studio/sailfish-vm/) or [@sailfish/types](https://github.com/Sailfish-Studio/sailfish-types) to be useful resources.
 
-Here is an example of an extension that uses Scratch.vm to toggle turbo mode, similar to the "runtime options" extension on [extensions.sailfish.studio](https://extensions.sailfish.studio/):
+Here is an example of an extension that uses Scratch.vm to toggle turbo mode, similar to the "runtime options" extension on [extensions.sailfish.studio](https://sailfish-extensions.pages.dev/):
 
 ```js extension=unsandboxed/turbo-mode
 (function(Scratch) {
@@ -312,7 +312,7 @@ If you're using the `vm`, `runtime` or `Cast` APIs a lot, common practise is to 
 
 ## Permissioned APIs
 
-Whereas sandboxed extensions are free to use APIs such as fetch() as they please, unsandboxed extensions should instead ask for permission before making a request to any remote service. This gives the user control over their privacy. While there are no technical measures enforcing this at runtime, it is required for all extensions on [extensions.sailfish.studio](https://extensions.sailfish.studio).
+Whereas sandboxed extensions are free to use APIs such as fetch() as they please, unsandboxed extensions should instead ask for permission before making a request to any remote service. This gives the user control over their privacy. While there are no technical measures enforcing this at runtime, it is required for all extensions on [extensions.sailfish.studio](https://sailfish-extensions.pages.dev).
 
 Requests to some popular services such as [GitHub Pages](https://pages.github.com/) or [GitLab Pages](https://about.gitlab.com/stages-devops-lifecycle/pages/) may be automatically approved, while requests to other random websites may show a prompt to the user. You shouldn't make any assumptions about this, and your code needs to ensure that it can gracefully handle the user rejecting the prompt (the extension should behave the same as it does when there is no internet connection).
 

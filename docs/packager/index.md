@@ -1,7 +1,7 @@
 # Sailfish Packager
 
 :::info
-Use the Sailfish Packager here: https://packager.sailfish.studio/
+Use the Sailfish Packager here: https://sailfish-packager.pages.dev/
 :::
 
 The Sailfish Packager converts Scratch projects into HTML files, zip archives, or executable programs for Windows, macOS, and Linux. It's like HTMLifier and the forkphorus packager.

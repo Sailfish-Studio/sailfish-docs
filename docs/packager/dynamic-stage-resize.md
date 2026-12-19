@@ -1,7 +1,7 @@
 # Dynamic stage resize
 
 :::info
-This page is about the [Sailfish Packager](https://sailfish.studio/).
+This page is about the [Sailfish Packager](https://sailfish-studio.pages.dev/).
 :::
 
 Dynamic stage resize will change the size of the stage to match whatever aspect ratio and resolution it's being displayed at.

@@ -77,7 +77,7 @@ $env:NODE_ENV="production"
 npm run build
 ```
 
-By default Sailfish generates links like `https://sailfish.studio/editor.html#123`. However, by setting the variables `ROOT=/` and `ROUTING_STYLE=wildcard` (in the same way that you set `NODE_ENV=production`), you can get routes like `https://sailfish.studio/123/editor` instead. Note that this requires a server that will setup the proper aliases. The webpack development server in scratch-gui is setup for this. For production you'd want something more like https://github.com/Sailfish-Studio/sailfish-studio.
+By default Sailfish generates links like `https://sailfish-studio.pages.dev/editor.html#123`. However, by setting the variables `ROOT=/` and `ROUTING_STYLE=wildcard` (in the same way that you set `NODE_ENV=production`), you can get routes like `https://sailfish-studio.pages.dev/123/editor` instead. Note that this requires a server that will setup the proper aliases. The webpack development server in scratch-gui is setup for this. For production you'd want something more like https://github.com/Sailfish-Studio/sailfish-studio.
 
 ## Linking other packages {#linking}
 

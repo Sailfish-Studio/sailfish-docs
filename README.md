@@ -1,6 +1,6 @@
 # Sailfish Docs
 
-https://docs.sailfish.studio/
+https://sailfish-docs.pages.dev/
 
 This repository contains the documentation for [Sailfish Studio](https://github.com/Sailfish-Studio).
 
@@ -23,6 +23,7 @@ To convert the markdown into a website we use a custom static site generator mai
 bun install
 bun run start   # or: bun --watch builder/server.ts -> http://localhost:3000/
 bun run build   # writes the static site to ./build
+bun run deploy:pages   # build + deploy to Cloudflare Pages (sailfish-docs)
 ```
 
 `PORT` changes the development server port (default `3000`).

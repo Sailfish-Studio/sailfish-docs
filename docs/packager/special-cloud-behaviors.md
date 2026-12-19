@@ -1,7 +1,7 @@
 # Special cloud behaviors
 
 :::info
-This page is about the [Sailfish Packager](https://sailfish.studio/).
+This page is about the [Sailfish Packager](https://sailfish-studio.pages.dev/).
 :::
 
 The disabled-by-default "Special cloud behaviors" option changes the behavior of specifically named cloud variables to unlock new compatibilities for your project. This is based on a [similar feature in HTMLifier](https://github.com/SheepTester/htmlifier/wiki/Special-cloud-behaviours). This feature can be enabled in the "Cloud variables" section.

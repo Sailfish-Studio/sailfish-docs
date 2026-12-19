@@ -2,7 +2,7 @@
 
 ## Short Answer {#short}
 
- * If you want to package or "HTMLify" a project to run it outside of the editor, use https://packager.sailfish.studio/
+ * If you want to package or "HTMLify" a project to run it outside of the editor, use https://sailfish-packager.pages.dev/
  * If you want to convert Scratch projects to readable and editable JavaScript, use https://leopardjs.vercel.app/ instead of Sailfish
 
 ## Long Answer {#long}

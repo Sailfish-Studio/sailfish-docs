@@ -13,7 +13,7 @@ Sailfish uses a *compiler* while Scratch uses an *interpreter*. This allows Sail
     <tbody>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/projects/310372816/">Quicksort</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/projects/310372816/">Quicksort</a></div>
                 <div>Sort 200000 random items</div>
                 <div>Lower is better</div>
             </td>
@@ -22,7 +22,7 @@ Sailfish uses a *compiler* while Scratch uses an *interpreter*. This allows Sail
         </tr>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/projects/412737809/">Cycles Raytracer</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/projects/412737809/">Cycles Raytracer</a></div>
                 <div>res=1 samp=10 dof=.08</div>
                 <div>Lower is better</div>
             </td>
@@ -31,7 +31,7 @@ Sailfish uses a *compiler* while Scratch uses an *interpreter*. This allows Sail
         </tr>
         <tr>
             <td>
-                <div><a href="https://sailfish.studio/projects/611788242/">Faster SHA-256 Hash</a></div>
+                <div><a href="https://sailfish-studio.pages.dev/projects/611788242/">Faster SHA-256 Hash</a></div>
                 <div>Hashes per second</div>
                 <div>Higher is better</div>
             </td>

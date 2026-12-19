@@ -8,7 +8,7 @@ The called "Sailfish Blocks" has a few new blocks in it. The name and compositio
 <is compiled? :: custom-arg>
 ```
 
-See https://sailfish.studio/projects/414716080/
+See https://sailfish-studio.pages.dev/projects/414716080/
 
 This is the only block in this list that is "compatible" with Scratch since it's actually just an argument reporter.
 

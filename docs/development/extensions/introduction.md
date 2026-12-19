@@ -18,7 +18,7 @@ We will discuss the difference between sandboxed and unsandboxed extensions at [
 
 ## Compatibility
 
-Custom extensions are not compatible with Scratch. Projects made using custom extensions cannot be uploaded to the Scratch website. They can, however, be packaged using the [Sailfish Packager](https://packager.sailfish.studio/).
+Custom extensions are not compatible with Scratch. Projects made using custom extensions cannot be uploaded to the Scratch website. They can, however, be packaged using the [Sailfish Packager](https://sailfish-packager.pages.dev/).
 
 ## Prerequisites
 

@@ -78,7 +78,7 @@ class HelloDocs {
       id: 'hellodocs',
       name: 'Hello Docs!',
       // highlight-next-line
-      docsURI: 'https://docs.sailfish.studio/development/extensions/docsURI-demo',
+      docsURI: 'https://sailfish-docs.pages.dev/development/extensions/docsURI-demo',
       blocks: [
         {
           opcode: 'hello',
